@@ -1,0 +1,103 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+.wrapper {
+  max-width: 768px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background: white;
+  border-radius: 6px;
+ 
+}
+
+
+header {
+  text-align: center;
+  padding: 24px 0;
+}
+header h1 {
+  margin-bottom: 8px;
+}
+header p {
+  color: #666;
+}
+
+
+.input-area {
+  padding: 20px;
+}
+.form-control {
+  margin-bottom: 16px;
+}
+.form-control label {
+  display: block;
+  margin-bottom: 6px;
+}
+.form-control input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.input-area button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background-color: #2b6cb0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  
+}
+.input-area button:hover {
+  background-color: #244f8a;
+}
+
+.bookmarks-area {
+  padding: 20px;
+  overflow-x: auto;
+}
+.bookmarks-area table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.bookmarks-area th, .bookmarks-area td {
+  text-align: left;
+  padding: 12px 8px;
+  border-bottom: 1px solid #ddd;
+}
+.bookmarks-area th {
+  background-color: #2b6cb0;
+  color: white;
+}
+.bookmarks-area td a {
+  text-decoration: none;
+  color: #2b6cb0;
+  border: 1px solid #2b6cb0;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+.bookmarks-area td a.visit {
+  background-color: #e6f4ff;
+}
+.bookmarks-area td a.visit:hover {
+  background-color: #cceeff;
+}
+.bookmarks-area td a.delete {
+  background-color: #fff0f0;
+  color: #d9534f;
+  border-color: #d9534f;
+}
+.bookmarks-area td a.delete:hover {
+  background-color: #ffdede;
+}
